@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+header img {
+  width: 25%;
+  margin: auto;
+  display: block;
+}
+
+main {
+  background-color: #f9f9f9;  
+  width: 80%;
+  margin: 20px auto;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+h1, h2 {
+  text-align: center;
+  margin: 5px 0;
+}
+
+.lyrics {
+  margin: auto;
+  line-height: 1.7;
+  text-align: center;
+}
+
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #ddd;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+footer img {
+  float: left;
+  width: 90px;
+  height: 65px;
+  margin-right: 10px;
+}
+
+footer p {
+  margin: 0;
+  line-height: 24px;
+}
+
+
